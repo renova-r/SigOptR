@@ -1,9 +1,12 @@
 Package: SigOptR
 Title: R API Wrapper for SigOpt
-Version: 0.0.1
+Version: 0.0.1.9001
 Author: Alexandra Johnson [aut, cre]
 Maintainer: Alexandra Johnson <alexandra@sigopt.com>
+Authors@R: person(given = "Alexandra", family = "Johnson", role = c("aut", "cre"),
+    email = "alexandra@sigopt.com")
 Description: Interfaces with the 'SigOpt' API. More info at <https://sigopt.com>.
+    Compatibility updates by Renova.
 Imports: httr, jsonlite
 Depends: R (>= 3.2.0)
 License: MIT + file LICENSE
